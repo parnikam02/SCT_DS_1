@@ -17,10 +17,10 @@ This project analyzes global population data for 2024 using the World Bank datas
 * Python
 * Pandas
 * Matplotlib
-
+*Google Colab
 ## 📁 Dataset
 
-* Source: World Bank Population Dataset (CSV)
+Source: World Bank Population Dataset (CSV) – Global population statistics by country
 
 ## 📈 Output
 
@@ -38,6 +38,10 @@ This project analyzes global population data for 2024 using the World Bank datas
 
 * `Task_01_Population_Analysis.ipynb` → Main analysis notebook
 * `API_SP.POP.TOTL_DS2_en_csv_v2_61.csv` → Dataset
+  
+## 📓 Google Colab Notebook
+
+👉 [Click here to view full analysis](https://colab.research.google.com/drive/1gqMKagGrucDf3S18LinBzciCmfKPd1VW?usp=sharing)
 
 ## 🎯 Conclusion
 
